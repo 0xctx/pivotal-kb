@@ -1,9 +1,17 @@
 {
  "curate": {
+  "every": "7d",
+  "kind": "agent",
+  "last_end": "2026-12-19T01:15:54Z",
+  "last_start": "2026-12-19T01:15:39Z",
+  "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
    "KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store"
-  ]
+  ],
+  "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY, KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+  "run": "50423954269",
+  "waiting": {}
  },
  "doctor": {
   "kind": "doctor",
@@ -17,9 +25,17 @@
   ]
  },
  "feed": {
+  "every": "6h",
+  "kind": "script",
+  "last_end": "2026-12-19T01:15:54Z",
+  "last_start": "2026-12-19T01:15:43Z",
+  "last_status": "needs-setup",
   "missing": [
    "KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store"
-  ]
+  ],
+  "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+  "run": "50423954269",
+  "waiting": {}
  },
  "site": {
   "defer_since": null,
