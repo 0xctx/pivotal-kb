@@ -27,14 +27,14 @@
  "feed": {
   "every": "6h",
   "kind": "script",
-  "last_end": "2026-12-20T14:30:27Z",
-  "last_start": "2026-12-20T14:30:14Z",
+  "last_end": "2026-12-20T23:30:19Z",
+  "last_start": "2026-12-20T23:30:07Z",
   "last_status": "needs-setup",
   "missing": [
    "KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store"
   ],
   "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
-  "run": "50637659917",
+  "run": "50694951657",
   "waiting": {}
  },
  "site": {
