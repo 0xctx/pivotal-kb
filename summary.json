@@ -23,8 +23,8 @@
   "feed": {
    "every": "6h",
    "kind": "script",
-   "last_end": "2026-12-22T19:17:09Z",
-   "last_start": "2026-12-22T19:16:58Z",
+   "last_end": "2026-12-23T05:56:55Z",
+   "last_start": "2026-12-23T05:56:38Z",
    "last_status": "needs-setup",
    "next_try": null,
    "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
@@ -324,8 +324,29 @@
    "status": "needs-setup",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-23T05:56:38Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "feed",
+   "leg": "feed-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+   "review": null,
+   "rounds": null,
+   "run": "51260830181",
+   "start": "2026-12-23T05:56:38Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-22T19:17:09Z"
+ "updated": "2026-12-23T05:56:55Z"
 }
