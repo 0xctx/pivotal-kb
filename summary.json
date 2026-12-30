@@ -1,14 +1,14 @@
 {
  "jobs": {
   "curate": {
-   "every": null,
-   "kind": null,
-   "last_end": null,
-   "last_start": null,
-   "last_status": null,
+   "every": "7d",
+   "kind": "agent",
+   "last_end": "2026-12-30T06:15:01Z",
+   "last_start": "2026-12-30T06:14:51Z",
+   "last_status": "needs-setup",
    "next_try": null,
-   "reason": null,
-   "waiting": null
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY, KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+   "waiting": {}
   },
   "extract": {
    "every": null,
@@ -21,14 +21,14 @@
    "waiting": null
   },
   "feed": {
-   "every": null,
-   "kind": null,
-   "last_end": null,
-   "last_start": null,
-   "last_status": null,
+   "every": "6h",
+   "kind": "script",
+   "last_end": "2026-12-30T06:15:01Z",
+   "last_start": "2026-12-30T06:14:49Z",
+   "last_status": "needs-setup",
    "next_try": null,
-   "reason": null,
-   "waiting": null
+   "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+   "waiting": {}
   },
   "site": {
    "every": null,
@@ -72,8 +72,50 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-30T06:14:49Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "feed",
+   "leg": "feed-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+   "review": null,
+   "rounds": null,
+   "run": "52693014660",
+   "start": "2026-12-30T06:14:49Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-30T06:14:51Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "curate",
+   "leg": "curate-1",
+   "merged": null,
+   "model": "coder",
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY, KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+   "review": "checker",
+   "rounds": 0,
+   "run": "52693014660",
+   "start": "2026-12-30T06:14:51Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-30T04:29:56Z"
+ "updated": "2026-12-30T06:15:01Z"
 }
