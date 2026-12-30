@@ -1,0 +1,44 @@
+{
+ "curate": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+   "KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store"
+  ]
+ },
+ "doctor": {
+  "kind": "doctor",
+  "last_end": "2026-12-30T04:29:56Z",
+  "last_status": "ok"
+ },
+ "extract": {
+  "missing": [
+   "GROQ_API_KEY or GEMINI_API_KEY",
+   "KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store"
+  ]
+ },
+ "feed": {
+  "missing": [
+   "KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store"
+  ]
+ },
+ "site": {
+  "defer_since": null,
+  "defers": 0,
+  "every": null,
+  "kind": "script",
+  "last_end": "2026-12-30T04:29:56Z",
+  "last_start": "2026-12-30T04:29:41Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "52679285446",
+  "waiting": {}
+ },
+ "transcribe": {
+  "missing": [
+   "GROQ_API_KEY",
+   "KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store"
+  ]
+ }
+}
