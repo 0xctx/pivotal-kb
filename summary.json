@@ -3,8 +3,8 @@
   "curate": {
    "every": "7d",
    "kind": "agent",
-   "last_end": "2026-12-30T06:15:01Z",
-   "last_start": "2026-12-30T06:14:51Z",
+   "last_end": "2026-12-31T10:47:11Z",
+   "last_start": "2026-12-31T10:46:55Z",
    "last_status": "needs-setup",
    "next_try": null,
    "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY, KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
@@ -23,8 +23,8 @@
   "feed": {
    "every": "6h",
    "kind": "script",
-   "last_end": "2026-12-30T21:19:32Z",
-   "last_start": "2026-12-30T21:19:20Z",
+   "last_end": "2026-12-31T10:47:11Z",
+   "last_start": "2026-12-31T10:46:51Z",
    "last_status": "needs-setup",
    "next_try": null,
    "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
@@ -156,8 +156,50 @@
    "status": "needs-setup",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-31T10:46:51Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "feed",
+   "leg": "feed-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+   "review": null,
+   "rounds": null,
+   "run": "52950633579",
+   "start": "2026-12-31T10:46:51Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-31T10:46:55Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "curate",
+   "leg": "curate-1",
+   "merged": null,
+   "model": "coder",
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY, KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+   "review": "checker",
+   "rounds": 0,
+   "run": "52950633579",
+   "start": "2026-12-31T10:46:55Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-30T21:19:32Z"
+ "updated": "2026-12-31T10:47:11Z"
 }
