@@ -32,15 +32,15 @@
   "defers": 0,
   "every": "6h",
   "kind": "script",
-  "last_end": "2027-01-01T22:43:40Z",
-  "last_start": "2027-01-01T22:43:28Z",
+  "last_end": "2027-01-02T11:26:24Z",
+  "last_start": "2027-01-02T11:26:14Z",
   "last_status": "needs-setup",
   "missing": [
    "KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store"
   ],
   "next_try": null,
   "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
-  "run": "53211145885",
+  "run": "53290722794",
   "waiting": {}
  },
  "site": {
